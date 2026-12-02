@@ -1,0 +1,1438 @@
+{
+ "generated_at": "4:15 PM CT, Wed Dec 2, 2026",
+ "snapshot_taken": "2026-12-02T22:15:19.402Z",
+ "office": {
+  "tagline": "Your office. Your rules. Your KC.",
+  "motivation": "Lead like the crew is watching, because they are.",
+  "weather": {
+   "has_data": true,
+   "source": "Open-Meteo, fetched at build time",
+   "temp_f": 62,
+   "label": "Overcast",
+   "emoji": "☁️",
+   "wind_mph": 6,
+   "is_day": true,
+   "days": [
+    {
+     "date": "2026-12-02",
+     "hi": 65,
+     "lo": 33,
+     "label": "Overcast",
+     "emoji": "☁️"
+    },
+    {
+     "date": "2026-12-03",
+     "hi": 58,
+     "lo": 49,
+     "label": "Heavy drizzle",
+     "emoji": "🌧️"
+    },
+    {
+     "date": "2026-12-04",
+     "hi": 61,
+     "lo": 52,
+     "label": "Light drizzle",
+     "emoji": "🌦️"
+    }
+   ]
+  },
+  "needs_you": {
+   "as_of": "4:00 PM CT, Dec 2, 2026",
+   "items": [
+    {
+     "text": "Test the SCENA app preview on iPhone",
+     "meta": null,
+     "done": false
+    },
+    {
+     "text": "Facebook Page rename to Scena is waiting on Facebook review",
+     "meta": null,
+     "done": false
+    },
+    {
+     "text": "F&C posting is paused until the pose library is approved",
+     "meta": null,
+     "done": false
+    },
+    {
+     "text": "Vector-style mascot sample is still coming",
+     "meta": null,
+     "done": false
+    }
+   ]
+  },
+  "usage": {
+   "as_of": "4:00 PM CT, Dec 2, 2026",
+   "weekly_used_pct": 69,
+   "resets": "Mon Dec 7, 10:24 AM CT",
+   "extra_credits_usd": 0,
+   "by_bot": [
+    {
+     "name": "Nando",
+     "emoji": "🧠",
+     "pct": 44
+    },
+    {
+     "name": "F&C Pro Painting",
+     "emoji": "🎨",
+     "pct": 30
+    },
+    {
+     "name": "Claude",
+     "emoji": "🛠️",
+     "pct": 11
+    },
+    {
+     "name": "TikTok",
+     "emoji": "🎵",
+     "pct": 8
+    },
+    {
+     "name": "Assistant Scroller",
+     "emoji": "🛒",
+     "pct": 2
+    },
+    {
+     "name": "Market Scroller",
+     "emoji": "📱",
+     "pct": 1
+    },
+    {
+     "name": "Others",
+     "emoji": "▫️",
+     "pct": 4
+    }
+   ],
+   "by_day": [
+    {
+     "label": "Mon 11/30",
+     "pct": 8
+    },
+    {
+     "label": "Tue 12/1",
+     "pct": 16
+    },
+    {
+     "label": "Since Tue 6 PM CT",
+     "pct": 76,
+     "note": "Share of this week's use, not a third calendar day"
+    }
+   ],
+   "routines_pct": 7,
+   "chat_work_pct": 93,
+   "tip": "Batch your asks, lock the style before generating, and hold app builds until you've tested."
+  },
+  "desks": [
+   {
+    "id": "nando",
+    "emoji": "🧠",
+    "name": "Nando",
+    "role": "Manager · boss desk",
+    "status": "on_duty",
+    "status_label": "At the boss desk",
+    "motto": "Keeps the whole office in sync.",
+    "usage_pct": 44
+   },
+   {
+    "id": "claude",
+    "emoji": "🛠️",
+    "name": "Claude",
+    "role": "SCENA app builder · F&C reviewer",
+    "status": "on_duty",
+    "status_label": "SCENA app + F&C review",
+    "motto": "Builds the map, checks the paint.",
+    "usage_pct": 11
+   },
+   {
+    "id": "fc",
+    "emoji": "🎨",
+    "name": "F&C Pro Painting",
+    "role": "Painting posts",
+    "status": "paused",
+    "status_label": "Posting paused",
+    "motto": "Brush and Roller wait for the green light.",
+    "usage_pct": 30
+   },
+   {
+    "id": "tiktok",
+    "emoji": "🎵",
+    "name": "TikTok",
+    "role": "Feed training",
+    "status": "on_call",
+    "status_label": "On call",
+    "motto": "Scrolling with a purpose.",
+    "usage_pct": 8
+   },
+   {
+    "id": "assistant_scroller",
+    "emoji": "🛒",
+    "name": "Assistant Scroller",
+    "role": "KS Marketplace",
+    "status": "scan",
+    "status_label": "Scans 12 PM + 5 PM",
+    "motto": "Kansas side deal radar.",
+    "usage_pct": 2
+   },
+   {
+    "id": "market_scroller",
+    "emoji": "📱",
+    "name": "Market Scroller",
+    "role": "MO Marketplace",
+    "status": "scan",
+    "status_label": "Scans 12 PM + 5 PM",
+    "motto": "Missouri side deal radar.",
+    "usage_pct": 1
+   },
+   {
+    "id": "calendar",
+    "emoji": "🗓️",
+    "name": "Nando Calendar",
+    "role": "Planner keeper",
+    "status": "on_call",
+    "status_label": "Planner on call",
+    "motto": "Every block has a place."
+   },
+   {
+    "id": "banker",
+    "emoji": "🏦",
+    "name": "Banker",
+    "role": "Money review",
+    "status": "on_call",
+    "status_label": "On call",
+    "motto": "Reads the numbers, never moves them."
+   },
+   {
+    "id": "kalshi",
+    "emoji": "🎲",
+    "name": "Kalshi",
+    "role": "Markets",
+    "status": "on_call",
+    "status_label": "On call",
+    "motto": "Odds in, hype out."
+   },
+   {
+    "id": "youtube",
+    "emoji": "📺",
+    "name": "Youtube",
+    "role": "YouTube research",
+    "status": "on_call",
+    "status_label": "On call",
+    "motto": "Learns the technique first."
+   },
+   {
+    "id": "editing",
+    "emoji": "🎬",
+    "name": "Editing",
+    "role": "Video + photo edits",
+    "status": "on_call",
+    "status_label": "On call",
+    "motto": "Cuts clean, ships clean."
+   },
+   {
+    "id": "gpt",
+    "emoji": "🤖",
+    "name": "GPT",
+    "role": "Research",
+    "status": "on_call",
+    "status_label": "On call",
+    "motto": "Digs until it finds the source."
+   }
+  ],
+  "quests": [
+   {
+    "id": "body",
+    "emoji": "🏋️",
+    "title": "Get to 175 lb lean",
+    "kind": "Main quest",
+    "deadline_label": "before summer 2027",
+    "target": "175 lb lean",
+    "progress_pct": null,
+    "note": "No current weight on file. Tell Nando your number and the bar fills."
+   },
+   {
+    "id": "save",
+    "emoji": "💰",
+    "title": "Save $10K",
+    "kind": "Main quest",
+    "deadline_label": "before summer 2027",
+    "target": "$10K saved",
+    "progress_pct": null,
+    "note": "No progress number yet. Banker can read it when you say go."
+   }
+  ],
+  "summer_date": "2027-06-21",
+  "side_quests": [
+   {
+    "emoji": "📈",
+    "title": "Level up in operations leadership",
+    "detail": "Coach crew leads, tighten huddles, own the numbers."
+   },
+   {
+    "emoji": "🧱",
+    "title": "Keep work and side businesses separate",
+    "detail": "Day job stays its own world."
+   },
+   {
+    "emoji": "🏗️",
+    "title": "Build F&C, SCENA and kc.flipzshop",
+    "detail": "Three businesses, one builder."
+   }
+  ],
+  "supplements": [
+   {
+    "slot": "morning",
+    "emoji": "🌅",
+    "name": "Vitamin D3",
+    "detail": "with breakfast"
+   },
+   {
+    "slot": "morning",
+    "emoji": "🐟",
+    "name": "Fish oil",
+    "detail": "with breakfast"
+   },
+   {
+    "slot": "morning",
+    "emoji": "💪",
+    "name": "Creatine 5 g",
+    "detail": "with breakfast"
+   },
+   {
+    "slot": "morning",
+    "emoji": "💊",
+    "name": "Multivitamin",
+    "detail": "with breakfast"
+   },
+   {
+    "slot": "night",
+    "emoji": "🌙",
+    "name": "Magnesium",
+    "detail": "at night"
+   },
+   {
+    "slot": "active",
+    "emoji": "⚡",
+    "name": "Electrolytes",
+    "detail": "on move or training days"
+   }
+  ],
+  "boxing": {
+   "goal": "Golden Gloves",
+   "line": "Boxing, lifting and a track background: conditioning, discipline, performance.",
+   "schedule_note": "Older plan: Mon to Thu, about 6 to 8 PM. The planner is the source of truth.",
+   "corners": [
+    {
+     "emoji": "💼",
+     "name": "Work",
+     "detail": "Ops manager, leading the crew"
+    },
+    {
+     "emoji": "💰",
+     "name": "Money",
+     "detail": "$10K by summer 2027"
+    },
+    {
+     "emoji": "🥊",
+     "name": "Body",
+     "detail": "175 lb lean, Golden Gloves"
+    },
+    {
+     "emoji": "🚀",
+     "name": "Business",
+     "detail": "F&C, SCENA, flipzshop"
+    }
+   ],
+   "round_secs": 180,
+   "rest_secs": 60
+  },
+  "rent": {
+   "due_day": 3,
+   "label": "Rent is due on the 3rd"
+  },
+  "worlds": {
+   "scena": {
+    "tagline": "A glowing 3D map of Kansas City with live pins.",
+    "pins": [
+     "🚦 Traffic",
+     "🌦️ Weather",
+     "📰 News",
+     "🚓 Police",
+     "🎤 Events",
+     "📞 311"
+    ],
+    "page_rule": "Hard news and police stories get the first 5 group slots each day. Everything else goes to the Page and the profile only.",
+    "hashtags_rule": "10 to 15 hashtags plus the waitlist line on every post.",
+    "slots_used": 4,
+    "slots_reserved": 0,
+    "slots_limit": 5,
+    "cooldown_active": true,
+    "cooldown_label": "On cooldown",
+    "last_flag": "2:26 PM CT, Dec 2",
+    "none_since": "No flags on Dec 1 or Dec 2",
+    "flags": [
+     {
+      "when": "Nov 26, 7:41 PM CT",
+      "what": "Hope Faith Thanksgiving, after 9 group shares"
+     },
+     {
+      "when": "Nov 27, 10:24 AM CT",
+      "what": "I-29 Subaru crash, on the first share"
+     },
+     {
+      "when": "Nov 27, 6:33 PM CT",
+      "what": "Finishing Subaru and Independence shares"
+     },
+     {
+      "when": "Nov 29, about 3:50 PM CT",
+      "what": "After about 20 shares across the day's first 4 posts"
+     },
+     {
+      "when": "Nov 30, 2:58 PM CT",
+      "what": "Kerr post, after about 11 group shares in 30 minutes"
+     }
+    ],
+    "posts": [
+     {
+      "when": "2026-12-02 1:25 PM CT",
+      "headline": "Martez Watson sentenced to 35 years for 2025 KCMO attempted robbery shooting",
+      "category": "BREAKING",
+      "share": "9 group shares owed · Profile shared"
+     },
+     {
+      "when": "2026-12-02 1:16 PM CT",
+      "headline": "Hen House El Mercado grand opening in KCK",
+      "category": null,
+      "share": "Groups done · Profile shared"
+     },
+     {
+      "when": "2026-12-02 12:20 PM CT",
+      "headline": "Candlelight vigil for Raytown Cpl. Joshua Kerr, Thu Dec 3 6-7 PM, Connection Point Church",
+      "category": "COMMUNITY",
+      "share": "Groups done · Profile shared"
+     },
+     {
+      "when": "2026-12-02 11:27 AM CT",
+      "headline": "KCMO woman killed in I-435 rollover near France Family Dr (KCK)",
+      "category": "BREAKING",
+      "share": "5 groups · Profile shared"
+     },
+     {
+      "when": "2026-12-02 ~10:18 AM CT",
+      "headline": "Foo Fighters at Kauffman Stadium Fri May 14 (tickets Dec 10, 10 AM)",
+      "category": "EVENTS",
+      "share": "Page + profile only"
+     },
+     {
+      "when": "2026-12-02 10:17 AM CT",
+      "headline": "Water main break closes 5th & Wyandotte downtown",
+      "category": "TRAFFIC",
+      "share": "9 groups · Profile shared"
+     }
+    ],
+    "queue": [],
+    "queue_counts": {
+     "awaiting": 0,
+     "skipped": 14,
+     "posted": 18
+    },
+    "app_last_build": "Preview build on the box",
+    "app_c1_feed": "preview-only",
+    "app_prod_note": "Production map is unchanged"
+   },
+   "fc": {
+    "tagline": "Residential painting. Clean lines, clean jobs.",
+    "paused": true,
+    "pause_reason": "Posting stays paused until the Brush and Roller pose library passes review.",
+    "reviewers": [
+     "Claude",
+     "Nando"
+    ],
+    "post_rule": "When it resumes: 1 PM CT sharp or skip the day, and every post needs Fernando's OK.",
+    "open_items": [
+     "Remove the trademark mark from the pose library",
+     "Redo the thinking pose",
+     "Review the vector style sample"
+    ],
+    "can_say": [
+     "Insured",
+     "Brings paint and supplies",
+     "Sherwin-Williams paint (text only)",
+     "Hablamos español"
+    ]
+   },
+   "flipz": {
+    "handle": "kc.flipzshop",
+    "tagline": "Graphic tees and hoodies, vintage and rap and movie and faith designs.",
+    "niche": [
+     "Graphic vintage",
+     "Nike / Starter / Stussy / Jordan",
+     "90s sports + college",
+     "Vintage Polo",
+     "Cargos + tech wear",
+     "Jorts + mesh shorts"
+    ],
+    "rules": "KC area, listed in the last 14 days, up to $80, at least $8 estimated profit.",
+    "clothing_finds": 0,
+    "clothing_near_misses": 6,
+    "clothing_searched_at": "2026-12-01 5 PM CT"
+   },
+   "ymm": {
+    "tagline": "Operations Manager. Crew first, numbers second.",
+    "ladder": [
+     {
+      "emoji": "🧰",
+      "step": "Crew member",
+      "done": true
+     },
+     {
+      "emoji": "🚚",
+      "step": "Crew lead + driver",
+      "done": true
+     },
+     {
+      "emoji": "🧭",
+      "step": "Operations Manager",
+      "done": true,
+      "here": true
+     },
+     {
+      "emoji": "🏆",
+      "step": "Ops leadership, next level",
+      "done": false
+     }
+    ],
+    "ladder_note": "Crew member to Ops Manager in about 4 months.",
+    "huddle": [
+     "Shout-outs",
+     "Google reviews",
+     "Wins and losses",
+     "Training",
+     "Driver alerts",
+     "Housekeeping",
+     "Damage review",
+     "What the numbers mean"
+    ],
+    "focus": [
+     "Train crew leads",
+     "Clear communication",
+     "Accountability",
+     "Coach without disrespect",
+     "Turn lessons into standards"
+    ]
+   },
+   "hq_vr": {
+    "tagline": "The whole bot team in a 3D house you can walk through, on your phone or a Quest.",
+    "floors": 2,
+    "bots": 11,
+    "features": [
+     "Live robot status",
+     "Approval inbox",
+     "Scoreboard",
+     "Goals board",
+     "Ghost Nando companion",
+     "Order desk"
+    ]
+   }
+  },
+  "marketplace": {
+   "has_data": true,
+   "scanned_at": "2026-12-01 5 PM CT",
+   "tier_counts": {
+    "S": 1,
+    "A": 27,
+    "B": 10
+   },
+   "tiers": {
+    "S": [
+     {
+      "model": "iPhone 13 (Pink)",
+      "price": "$220",
+      "city": "Kansas City, MO"
+     }
+    ],
+    "A": [
+     {
+      "model": "iPhone 15 Pro Max",
+      "price": "$550",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 Pro Max (White Titanium)",
+      "price": "$550",
+      "city": "Lee's Summit, MO"
+     },
+     {
+      "model": "iPhone 17 Pro Max",
+      "price": "$950",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 16 Pro Max",
+      "price": "$650",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 Plus (Blue)",
+      "price": "$349",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 13 Pro Max",
+      "price": "$250",
+      "city": "Belton, MO"
+     },
+     {
+      "model": "iPhone 16",
+      "price": "$500",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 Plus",
+      "price": "$449",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 Pro Max",
+      "price": "$600",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14",
+      "price": "$300",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14 Pro Max (White)",
+      "price": "$550",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 (Black)",
+      "price": "$500",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 (Pink)",
+      "price": "$500",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14",
+      "price": "$400",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14",
+      "price": "$430",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14 (Red)",
+      "price": "$430",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14 (Red)",
+      "price": "$430",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15",
+      "price": "$180",
+      "city": "Blue Springs, MO"
+     },
+     {
+      "model": "iPhone 16 Pro Max (Space Black)",
+      "price": "$700",
+      "city": "Blue Springs, MO"
+     },
+     {
+      "model": "iPhone 16 Pro Max",
+      "price": "$700",
+      "city": "Independence, MO"
+     },
+     {
+      "model": "iPhone 15 Pro Max",
+      "price": "$525",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 Plus",
+      "price": "$385",
+      "city": "Belton, MO"
+     },
+     {
+      "model": "iPhone 14 Pro (Black)",
+      "price": "$375",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14 Plus (White)",
+      "price": "$350",
+      "city": "Lee's Summit, MO"
+     },
+     {
+      "model": "iPhone 16 Pro (Black Titanium)",
+      "price": "$675",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 13 (Midnight)",
+      "price": "$200",
+      "city": "Sugar Creek, MO"
+     },
+     {
+      "model": "iPhone 16 Pro (Desert Titanium)",
+      "price": "$650",
+      "city": "Kansas City, MO"
+     }
+    ],
+    "B": [
+     {
+      "model": "iPhone 15 Pro (Natural Titanium)",
+      "price": "$425",
+      "city": "Raytown, MO"
+     },
+     {
+      "model": "iPhone 16 Pro Max",
+      "price": "$750",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 16 Plus (Black)",
+      "price": "$575",
+      "city": "Lee's Summit, MO"
+     },
+     {
+      "model": "iPhone 17 Pro Max (Orange)",
+      "price": "$775",
+      "city": "Blue Springs, MO"
+     },
+     {
+      "model": "iPhone 13 Pro Max (Alpine Green)",
+      "price": "$390",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14 Pro Max (Black)",
+      "price": "$400",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 14 Pro Max (Purple)",
+      "price": "$550",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 16 Pro Max 512GB",
+      "price": "$850",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 15 (cracked back glass)",
+      "price": "$220",
+      "city": "Kansas City, MO"
+     },
+     {
+      "model": "iPhone 17 Air (Black)",
+      "price": "$675",
+      "city": "Kansas City, MO"
+     }
+    ]
+   },
+   "new_ungraded_count": 22
+  },
+  "planner": {
+   "has_data": false,
+   "blocks": null
+  },
+  "trophies": [
+   {
+    "emoji": "🚀",
+    "title": "Crew to Ops Manager",
+    "detail": "About 4 months"
+   },
+   {
+    "emoji": "🗺️",
+    "title": "SCENA app preview",
+    "detail": "Preview built, prod map unchanged"
+   },
+   {
+    "emoji": "🏠",
+    "title": "Agency HQ built",
+    "detail": "11 bot rooms, 2 floors"
+   },
+   {
+    "emoji": "🗣️",
+    "title": "Bilingual",
+    "detail": "English + Spanish"
+   },
+   {
+    "emoji": "🥊",
+    "title": "Golden Gloves goal",
+    "detail": "In his sights"
+   },
+   {
+    "emoji": "🏃",
+    "title": "Track background",
+    "detail": "On his profile"
+   }
+  ],
+  "books": [
+   "The Prince",
+   "The 48 Laws of Power",
+   "The Laws of Human Nature",
+   "Games People Play",
+   "How to Win Friends and Influence People",
+   "Surrounded by Psychopaths"
+  ],
+  "charts": {
+   "usage": {
+    "weekly_pct": 69,
+    "as_of": "4:00 PM CT, Dec 2, 2026",
+    "resets": "Mon Dec 7, 10:24 AM CT",
+    "trend": [
+     {
+      "as_of": "10:16 AM CT, Dec 2, 2026",
+      "pct": 45.4
+     },
+     {
+      "as_of": "1:05 PM CT, Dec 2, 2026",
+      "pct": 56.3
+     },
+     {
+      "as_of": "4:00 PM CT, Dec 2, 2026",
+      "pct": 69
+     }
+    ],
+    "building_history": false,
+    "by_day": [
+     {
+      "label": "Mon 11/30",
+      "pct": 8
+     },
+     {
+      "label": "Tue 12/1",
+      "pct": 16
+     },
+     {
+      "label": "Since Tue 6 PM CT",
+      "pct": 76,
+      "note": "Share of this week's use, not a third calendar day"
+     }
+    ],
+    "by_bot": [
+     {
+      "name": "Nando",
+      "emoji": "🧠",
+      "pct": 44
+     },
+     {
+      "name": "F&C Pro Painting",
+      "emoji": "🎨",
+      "pct": 30
+     },
+     {
+      "name": "Claude",
+      "emoji": "🛠️",
+      "pct": 11
+     },
+     {
+      "name": "TikTok",
+      "emoji": "🎵",
+      "pct": 8
+     },
+     {
+      "name": "Assistant Scroller",
+      "emoji": "🛒",
+      "pct": 2
+     },
+     {
+      "name": "Market Scroller",
+      "emoji": "📱",
+      "pct": 1
+     },
+     {
+      "name": "Others",
+      "emoji": "▫️",
+      "pct": 4
+     }
+    ],
+    "routines_pct": 7,
+    "chat_work_pct": 93,
+    "insights": {
+     "weekly": "69% of this week's tank is used. It refills Mon Dec 7, 10:24 AM CT.",
+     "by_day": "76% of this week's use came after Tue 6 PM CT. That bar is a share of the week, not a third calendar day.",
+     "by_bot": "Nando leads at 44%. Nando and F&C Pro Painting together are 74% of the week.",
+     "split": "Chat work is ~93% of the week; automatic routines are ~7%."
+    }
+   },
+   "scena": {
+    "has_data": true,
+    "posts_per_day": [
+     {
+      "date": "2026-11-26",
+      "label": "Nov 26",
+      "count": 8
+     },
+     {
+      "date": "2026-11-27",
+      "label": "Nov 27",
+      "count": 7
+     },
+     {
+      "date": "2026-11-28",
+      "label": "Nov 28",
+      "count": 3
+     },
+     {
+      "date": "2026-11-29",
+      "label": "Nov 29",
+      "count": 11
+     },
+     {
+      "date": "2026-11-30",
+      "label": "Nov 30",
+      "count": 10
+     },
+     {
+      "date": "2026-12-01",
+      "label": "Dec 1",
+      "count": 5
+     },
+     {
+      "date": "2026-12-02",
+      "label": "Dec 2",
+      "count": 9
+     }
+    ],
+    "by_category": [
+     {
+      "category": "BREAKING",
+      "count": 13
+     },
+     {
+      "category": "Untagged",
+      "count": 13
+     },
+     {
+      "category": "COMMUNITY",
+      "count": 12
+     },
+     {
+      "category": "EVENTS",
+      "count": 5
+     },
+     {
+      "category": "TRAFFIC",
+      "count": 4
+     },
+     {
+      "category": "POLICE",
+      "count": 2
+     },
+     {
+      "category": "SPORTS",
+      "count": 2
+     },
+     {
+      "category": "HEALTH",
+      "count": 1
+     },
+     {
+      "category": "MISSING",
+      "count": 1
+     }
+    ],
+    "category_over_time": {
+     "labels": [
+      "Nov 26",
+      "Nov 27",
+      "Nov 28",
+      "Nov 29",
+      "Nov 30",
+      "Dec 1",
+      "Dec 2"
+     ],
+     "dates": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
+     ],
+     "series": [
+      {
+       "category": "BREAKING",
+       "values": [
+        2,
+        1,
+        0,
+        1,
+        4,
+        2,
+        3
+       ]
+      },
+      {
+       "category": "Untagged",
+       "values": [
+        0,
+        2,
+        2,
+        7,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "category": "COMMUNITY",
+       "values": [
+        3,
+        1,
+        1,
+        1,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "category": "EVENTS",
+       "values": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+       ]
+      },
+      {
+       "category": "TRAFFIC",
+       "values": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "category": "POLICE",
+       "values": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+       ]
+      },
+      {
+       "category": "SPORTS",
+       "values": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "category": "HEALTH",
+       "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+       ]
+      },
+      {
+       "category": "MISSING",
+       "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    "shares_per_day": [
+     {
+      "date": "2026-11-26",
+      "label": "Nov 26",
+      "shares": 28
+     },
+     {
+      "date": "2026-11-27",
+      "label": "Nov 27",
+      "shares": 26
+     },
+     {
+      "date": "2026-11-28",
+      "label": "Nov 28",
+      "shares": 11
+     },
+     {
+      "date": "2026-11-29",
+      "label": "Nov 29",
+      "shares": 21
+     },
+     {
+      "date": "2026-11-30",
+      "label": "Nov 30",
+      "shares": 0,
+      "incomplete": true,
+      "unknown_posts": 8
+     },
+     {
+      "date": "2026-12-01",
+      "label": "Dec 1",
+      "shares": 21
+     },
+     {
+      "date": "2026-12-02",
+      "label": "Dec 2",
+      "shares": 14,
+      "incomplete": true,
+      "unknown_posts": 2
+     }
+    ],
+    "flags": [
+     {
+      "when": "Nov 26, 7:41 PM CT",
+      "what": "Hope Faith Thanksgiving, after 9 group shares",
+      "date": "2026-11-26"
+     },
+     {
+      "when": "Nov 27, 10:24 AM CT",
+      "what": "I-29 Subaru crash, on the first share",
+      "date": "2026-11-27"
+     },
+     {
+      "when": "Nov 27, 6:33 PM CT",
+      "what": "Finishing Subaru and Independence shares",
+      "date": "2026-11-27"
+     },
+     {
+      "when": "Nov 29, about 3:50 PM CT",
+      "what": "After about 20 shares across the day's first 4 posts",
+      "date": "2026-11-29"
+     },
+     {
+      "when": "Nov 30, 2:58 PM CT",
+      "what": "Kerr post, after about 11 group shares in 30 minutes",
+      "date": "2026-11-30"
+     }
+    ],
+    "insights": {
+     "posts": "53 Page posts across 7 days. Busiest was Nov 29 with 11.",
+     "category": "BREAKING leads the tagged posts with 13 of 53. 13 are untagged in the log.",
+     "shares": "Highest recorded group-share day is Nov 26 with 28 shares. Some posts are marked groups-done with no count, so a few days are a floor, not a total.",
+     "flags": "5 flags, Nov 26, 7:41 PM CT to Nov 30, 2:58 PM CT. None on Dec 1, Dec 2."
+    },
+    "post_count": 53,
+    "day_count": 7
+   },
+   "marketplace": {
+    "has_data": true,
+    "tier_now": {
+     "S": 1,
+     "A": 27,
+     "B": 10,
+     "scanned_at": "2026-12-01 5 PM"
+    },
+    "tier_over_time": [
+     {
+      "date": "2026-11-27",
+      "slot": "5 PM",
+      "label": "Nov 27 5 PM",
+      "S": 1,
+      "A": 38,
+      "B": 15,
+      "graded": 54
+     },
+     {
+      "date": "2026-11-28",
+      "slot": "12 PM",
+      "label": "Nov 28 12 PM",
+      "S": 1,
+      "A": 32,
+      "B": 14,
+      "graded": 47
+     },
+     {
+      "date": "2026-11-28",
+      "slot": "5 PM",
+      "label": "Nov 28 5 PM",
+      "S": 1,
+      "A": 30,
+      "B": 14,
+      "graded": 45
+     },
+     {
+      "date": "2026-11-29",
+      "slot": "12 PM",
+      "label": "Nov 29 12 PM",
+      "S": 2,
+      "A": 31,
+      "B": 15,
+      "graded": 48
+     },
+     {
+      "date": "2026-11-29",
+      "slot": "5 PM",
+      "label": "Nov 29 5 PM",
+      "S": 1,
+      "A": 34,
+      "B": 14,
+      "graded": 49
+     },
+     {
+      "date": "2026-12-01",
+      "slot": "12 PM",
+      "label": "Dec 1 12 PM",
+      "S": 2,
+      "A": 29,
+      "B": 14,
+      "graded": 45
+     },
+     {
+      "date": "2026-12-01",
+      "slot": "5 PM",
+      "label": "Dec 1 5 PM",
+      "S": 1,
+      "A": 27,
+      "B": 10,
+      "graded": 38
+     }
+    ],
+    "price_histogram": {
+     "buckets": [
+      {
+       "lo": 100,
+       "hi": 200,
+       "label": "$100–$199",
+       "count": 1
+      },
+      {
+       "lo": 200,
+       "hi": 300,
+       "label": "$200–$299",
+       "count": 4
+      },
+      {
+       "lo": 300,
+       "hi": 400,
+       "label": "$300–$399",
+       "count": 6
+      },
+      {
+       "lo": 400,
+       "hi": 500,
+       "label": "$400–$499",
+       "count": 7
+      },
+      {
+       "lo": 500,
+       "hi": 600,
+       "label": "$500–$599",
+       "count": 9
+      },
+      {
+       "lo": 600,
+       "hi": 700,
+       "label": "$600–$699",
+       "count": 5
+      },
+      {
+       "lo": 700,
+       "hi": 800,
+       "label": "$700–$799",
+       "count": 4
+      },
+      {
+       "lo": 800,
+       "hi": 900,
+       "label": "$800–$899",
+       "count": 1
+      },
+      {
+       "lo": 900,
+       "hi": 1000,
+       "label": "$900–$999",
+       "count": 1
+      }
+     ],
+     "n": 38,
+     "unit": "listing price"
+    },
+    "by_model": [
+     {
+      "model": "iPhone 15",
+      "count": 12,
+      "median": 474,
+      "low": 180,
+      "high": 600
+     },
+     {
+      "model": "iPhone 14",
+      "count": 10,
+      "median": 415,
+      "low": 300,
+      "high": 550
+     },
+     {
+      "model": "iPhone 16",
+      "count": 9,
+      "median": 675,
+      "low": 500,
+      "high": 850
+     },
+     {
+      "model": "iPhone 13",
+      "count": 4,
+      "median": 235,
+      "low": 200,
+      "high": 390
+     },
+     {
+      "model": "iPhone 17",
+      "count": 3,
+      "median": 775,
+      "low": 675,
+      "high": 950
+     }
+    ],
+    "finds_over_time": [
+     {
+      "date": "2026-11-27",
+      "slot": "5 PM",
+      "label": "Nov 27 5 PM",
+      "clothing": 4,
+      "near_misses": 0,
+      "new_iphones": 10
+     },
+     {
+      "date": "2026-11-28",
+      "slot": "12 PM",
+      "label": "Nov 28 12 PM",
+      "clothing": 4,
+      "near_misses": 0,
+      "new_iphones": 5
+     },
+     {
+      "date": "2026-11-28",
+      "slot": "5 PM",
+      "label": "Nov 28 5 PM",
+      "clothing": 2,
+      "near_misses": 0,
+      "new_iphones": 8
+     },
+     {
+      "date": "2026-11-29",
+      "slot": "12 PM",
+      "label": "Nov 29 12 PM",
+      "clothing": 1,
+      "near_misses": 4,
+      "new_iphones": 10
+     },
+     {
+      "date": "2026-11-29",
+      "slot": "5 PM",
+      "label": "Nov 29 5 PM",
+      "clothing": 8,
+      "near_misses": 11,
+      "new_iphones": 11
+     },
+     {
+      "date": "2026-11-30",
+      "slot": "5 PM",
+      "label": "Nov 30 5 PM",
+      "clothing": 0,
+      "near_misses": 5,
+      "new_iphones": 20
+     },
+     {
+      "date": "2026-12-01",
+      "slot": "12 PM",
+      "label": "Dec 1 12 PM",
+      "clothing": 0,
+      "near_misses": 5,
+      "new_iphones": 9
+     },
+     {
+      "date": "2026-12-01",
+      "slot": "5 PM",
+      "label": "Dec 1 5 PM",
+      "clothing": 0,
+      "near_misses": 6,
+      "new_iphones": 33
+     }
+    ],
+    "insights": {
+     "tiers": "A-tier is 27 of 38 graded listings (71%) on the 2026-12-01 5 PM sheet.",
+     "prices": "9 of 38 graded listings sit in the $500–$599 band. Median listing price is $500.",
+     "finds": "New iPhone finds ranged from 5 to 33 across 8 scans. Clothing keepers peaked at 8 in one scan.",
+     "models": "iPhone 15 is the most listed model, 12 of 38 graded, median listing price $474.",
+     "tier_trend": "Graded S/A/B listings went from 54 (Nov 27, 5 PM) to 38 (Dec 1, 5 PM)."
+    },
+    "building_history": false
+   },
+   "fc": {
+    "has_data": true,
+    "verdicts": [
+     {
+      "verdict": "favorite",
+      "count": 3
+     },
+     {
+      "verdict": "like",
+      "count": 1
+     },
+     {
+      "verdict": "approve",
+      "count": 11
+     },
+     {
+      "verdict": "draft-pending",
+      "count": 4
+     },
+     {
+      "verdict": "unlike",
+      "count": 4
+     },
+     {
+      "verdict": "reject",
+      "count": 4
+     }
+    ],
+    "review_total": 27,
+    "open_review_items": 3,
+    "paused": true,
+    "insights": {
+     "verdicts": "27 taste reviews on file. 3 marked favorite. 4 still draft-pending.",
+     "pipeline": "3 pose-library items are still in review. Posting is paused."
+    },
+    "building_history": false
+   }
+  }
+ }
+}
