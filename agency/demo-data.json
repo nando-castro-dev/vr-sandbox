@@ -1,5 +1,5 @@
 {
-  "_note": "Demo data shaped like GET /api/hq (v6). Fields with example:true are mock; source:<file> came from /workspace/ai-agency/help.",
+  "_note": "Demo data shaped like GET /api/hq (v6). SAMPLE DATA for the public site.",
   "updated": "2026-11-19T22:30:00.000Z",
   "stuckRules": {
     "workingMin": 45,
@@ -445,7 +445,7 @@
         {
           "t": "2026-11-19T18:00:00.000Z",
           "state": "working",
-          "task": "Moved gym block"
+          "task": "Moved a sample block"
         },
         {
           "t": "2026-11-19T18:10:00.000Z",
@@ -538,12 +538,12 @@
     },
     {
       "id": "g_weight",
-      "title": "Weight to 175 lb lean",
+      "title": "Sample fitness goal",
       "owner": "nando",
-      "start": 195,
-      "progress": 186,
+      "start": 200,
+      "progress": 190,
       "unit": "lb",
-      "target": 175,
+      "target": 180,
       "example": true
     },
     {
@@ -577,32 +577,32 @@
     "date": "2026-11-19",
     "plan": [
       {
-        "time": "5:00 AM",
-        "label": "Wake up",
+        "time": "7:00 AM",
+        "label": "Sample block: morning routine",
         "type": "personal",
         "source": "calendar-plan.json"
       },
       {
-        "time": "5:00 AM",
-        "label": "Run & workout",
+        "time": "7:30 AM",
+        "label": "Sample block: workout",
         "type": "training",
         "source": "calendar-plan.json"
       },
       {
-        "time": "8:15 PM",
-        "label": "Shower",
+        "time": "12:00 PM",
+        "label": "Sample block: lunch",
         "type": "personal",
         "source": "calendar-plan.json"
       },
       {
-        "time": "9:00 PM",
-        "label": "Evening free time",
+        "time": "3:00 PM",
+        "label": "Sample block: project time",
         "type": "free",
         "source": "calendar-plan.json"
       },
       {
-        "time": "9:10 PM",
-        "label": "Wind down",
+        "time": "8:00 PM",
+        "label": "Sample block: evening free time",
         "type": "personal",
         "source": "calendar-plan.json"
       }
